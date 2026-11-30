@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panaderia Santa Rosa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/stylo.css">
+
+</head>
+
+<body class="pagina-inicio">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light ">
+        <div class="container-fluid">
+            <a class="navbar-brand fs-2 " href="index.html">Panadería Santa Rosa</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto fs-5">
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="pedidos.html">Pedidos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-3 " href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="carruselPanes" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/imag1.jpg" class="d-block w-100" alt="Pan 1">
+            </div>
+            <div class="carousel-item">
+                <img src="img/imag2.jpg" class="d-block w-100" alt="Pan 2">
+            </div>
+            <div class="carousel-item">
+                <img src="img/imag3.jpg" class="d-block w-100" alt="Pan 3">
+            </div>
+        </div>
+        <div class="banner-texto">
+            <h1 class="titulo-banner">Pan horneado cada día para ti y tu familia</h1>
+            <div>
+                <a href="productos.html" class="btn btn-claro me-2">Ver productos</a>
+                <a href="pedidos.html" class="btn btn-outline-light">Hacer pedido</a>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselPanes" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselPanes" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+
+    </div>
+
+    <section class="container py-5">
+        <div class="row g-4">
+            <div class="col-12 col-md-4">
+                <div class="card tarjeta-inicio h-100">
+                    <img src="img/frances.jpg" class="card-img-top" alt="Productos">
+                    <div class="card-body text-center">
+                        <h2 class="titulo-seccion">Productos</h2>
+                        <p>Panes, pasteles y bocaditos preparados con ingredientes de calidad.</p>
+                        <a href="productos.html" class="btn btn-primary">Ver productos</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card tarjeta-inicio h-100">
+                    <img src="img/ft_pedidos.png" class="card-img-top img-ilustracion" alt="Pedidos">
+                    <div class="card-body text-center">
+                        <h2 class="titulo-seccion">Pedidos</h2>
+                        <p>Elige tus productos, llena tus datos y recoge en la tienda, sin hacer cola.</p>
+                        <a href="pedidos.html" class="btn btn-primary">Hacer pedido</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card tarjeta-inicio h-100">
+                    <img src="img/ft_contacto.png" class="card-img-top img-ilustracion" alt="Contacto">
+                    <div class="card-body text-center">
+                        <h2 class="titulo-seccion">Contacto</h2>
+                        <p>¿Tienes alguna duda o un encargo especial? Escríbenos o visítanos.</p>
+                        <a href="contacto.html" class="btn btn-primary">Contáctanos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer-panaderia">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h3>Panadería Santa Rosa</h3>
+                    <p>
+                        Elaboramos panes, pasteles y bocaditos
+                        con ingredientes de calidad y mucho cariño
+                        para compartir con tu familia.
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Enlaces rápidos</h4>
+                    <ul class="lista-footer">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="pedidos.html">Pedidos</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h4>Contáctanos</h4>
+                    <p><i class="bi bi-telephone-fill"></i> +51 999 999 999</p>
+                    <p><i class="bi bi-envelope-fill"></i> contacto@panaderiasantarosa.example</p>
+                    <p><i class="bi bi-geo-alt-fill"></i> Plaza Mayor de Lima, Perú (referencial)</p>
+
+                    <div class="redes-footer">
+                        <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                        <a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center derechos-footer">
+                <p>
+                    © 2026 Panadería Santa Rosa.
+                    Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
