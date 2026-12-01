@@ -138,10 +138,22 @@ form.addEventListener("submit", function (evento) {
         mensaje.textContent = "Agrega al menos un producto a tu pedido.";
         return;
     }
+    fetch('/api/pedidos', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            nombre: nombre.value.trim(),
+            apellido: apellido.value.trim(),
+            telefono: telefono.value.trim(),
+            items: pedido
+        })
+    })
+    .then(response => response.json())
+    .then(data => {
+        mensaje.className = "alert alert-success mt-3";
+        mensaje.textContent = "Ya se registró correctamente tu pedido. Nos contactaremos en breve con usted.";
+    });
 
-    mensaje.className = "alert alert-success mt-3";
-    mensaje.textContent = "Ya se registró correctamente tu pedido. Nos contactaremos en breve con usted.";
-    
     form.reset();
     form.querySelectorAll(".is-valid, .is-invalid").forEach(function (c) {
         c.classList.remove("is-valid", "is-invalid");
